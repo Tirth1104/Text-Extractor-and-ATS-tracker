@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 transition-colors duration-200;
+  }
+  .dark body {
+    @apply bg-gray-950 text-gray-100;
+  }
+}
+
+/* Custom Stylish Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-indigo-50 dark:bg-gray-900 border-l border-indigo-100 dark:border-gray-800 rounded-r-xl;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-indigo-500/80 dark:bg-indigo-600/80 rounded-full border-[2px] border-solid border-indigo-50 dark:border-gray-900 bg-clip-padding;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-indigo-600 dark:bg-indigo-500 border-[1px];
+}
+
+/* Firefox compatibility */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #6366f1 #eef2ff;
+  /* indigo-500 indigo-50 */
+}
+
+.dark * {
+  scrollbar-color: #4f46e5 #111827;
+  /* indigo-600 gray-900 */
+}

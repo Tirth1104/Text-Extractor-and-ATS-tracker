@@ -1,0 +1,177 @@
+{
+    "Full Stack Developer": {
+        "languages": [
+            "JavaScript",
+            "TypeScript",
+            "Python"
+        ],
+        "frontend": [
+            "React",
+            "HTML",
+            "CSS",
+            "Tailwind CSS"
+        ],
+        "backend": [
+            "Node.js",
+            "Express.js",
+            "REST APIs"
+        ],
+        "database": [
+            "MongoDB",
+            "PostgreSQL"
+        ],
+        "tools": [
+            "Git",
+            "Docker",
+            "Postman"
+        ],
+        "soft_skills": [
+            "Problem Solving",
+            "Communication",
+            "Teamwork"
+        ]
+    },
+    "Frontend Developer": {
+        "languages": [
+            "JavaScript",
+            "TypeScript"
+        ],
+        "frontend": [
+            "React",
+            "Next.js",
+            "HTML",
+            "CSS",
+            "Tailwind CSS"
+        ],
+        "tools": [
+            "Git",
+            "Figma",
+            "Webpack"
+        ],
+        "soft_skills": [
+            "Creativity",
+            "Communication",
+            "Attention to Detail"
+        ]
+    },
+    "Backend Developer": {
+        "languages": [
+            "Python",
+            "Java",
+            "Node.js"
+        ],
+        "frameworks": [
+            "Django",
+            "Flask",
+            "Express.js"
+        ],
+        "database": [
+            "MySQL",
+            "MongoDB",
+            "Redis"
+        ],
+        "tools": [
+            "Docker",
+            "Git",
+            "Postman"
+        ],
+        "concepts": [
+            "REST APIs",
+            "Authentication",
+            "Microservices"
+        ]
+    },
+    "Data Analyst": {
+        "languages": [
+            "Python",
+            "SQL"
+        ],
+        "libraries": [
+            "Pandas",
+            "NumPy",
+            "Matplotlib"
+        ],
+        "tools": [
+            "Excel",
+            "Power BI",
+            "Tableau"
+        ],
+        "concepts": [
+            "Data Cleaning",
+            "Data Visualization",
+            "Statistical Analysis"
+        ]
+    },
+    "Machine Learning Engineer": {
+        "languages": [
+            "Python",
+            "R"
+        ],
+        "libraries": [
+            "TensorFlow",
+            "PyTorch",
+            "Scikit-learn"
+        ],
+        "concepts": [
+            "Machine Learning",
+            "Deep Learning",
+            "Natural Language Processing"
+        ],
+        "tools": [
+            "Jupyter Notebook",
+            "Docker",
+            "Git"
+        ]
+    },
+    "DevOps Engineer": {
+        "languages": [
+            "Python",
+            "Bash",
+            "Go"
+        ],
+        "tools": [
+            "Docker",
+            "Kubernetes",
+            "Git",
+            "Jenkins",
+            "Terraform",
+            "Ansible"
+        ],
+        "cloud": [
+            "AWS",
+            "Azure",
+            "GCP",
+            "Linux"
+        ],
+        "concepts": [
+            "CI/CD",
+            "Infrastructure as Code",
+            "Monitoring"
+        ]
+    },
+    "Mobile App Developer": {
+        "languages": [
+            "JavaScript",
+            "TypeScript",
+            "Kotlin",
+            "Swift",
+            "Dart"
+        ],
+        "frameworks": [
+            "React Native",
+            "Flutter",
+            "iOS",
+            "Android"
+        ],
+        "tools": [
+            "Git",
+            "Xcode",
+            "Android Studio"
+        ],
+        "concepts": [
+            "Mobile UI/UX",
+            "App Store Deployment",
+            "API Integration"
+        ]
+    }
+}
